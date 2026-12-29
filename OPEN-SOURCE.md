@@ -38,3 +38,19 @@ Projects I follow and contribute to: Chatwoot, ERPNext, Listmonk, Twenty.
 
 - **Listmonk** — issue #3325 update 1 Nov: claim retry still blocked by the same GitHub save error; kabeer7121's analysis comment was also deleted from the issue, which now shows 0 comments. Retry pending.
 - **Listmonk** — issue #3325 update 4 Nov: claim retry still blocked by the same GitHub save error on listmonk; ERPNext comments post cleanly, so the block looks listmonk-specific. Retry pending.
+
+## December 2026 updates
+
+- **Chatwoot** — issue #16368 was re-confirmed on 15 Dec on the latest
+  develop: a Number custom attribute set to 0 still shows "Enter value"
+  after a reload. I re-checked `OtherAttribute.vue` on develop on 29 Dec
+  and the three `||` fallbacks my PR replaces are still there, so the bug
+  is still unfixed upstream.
+- **Chatwoot** — PR #16373 is still open as a Draft and now conflicts with
+  develop, so it needs a branch update and conflict resolution before it
+  can go to maintainer review.
+- **Listmonk** — issue #3325 closed as completed on 1 Nov, so the claim
+  retry noted above is no longer pending and that track is closed. Not my
+  merged work.
+- **Chatwoot** — issues #16340, #16354, #16382 and #16383 are still open
+  with no assignee as of 29 Dec, still waiting on maintainer direction.
