@@ -54,3 +54,12 @@ Projects I follow and contribute to: Chatwoot, ERPNext, Listmonk, Twenty.
   merged work.
 - **Chatwoot** — issues #16340, #16354, #16382 and #16383 are still open
   with no assignee as of 29 Dec, still waiting on maintainer direction.
+
+## January 2027 updates
+
+- **Listmonk** — issue #3472 (SES bounces rejected when the SNS topic uses
+  SignatureVersion 2): I reported and tracked this on 30-31 Dec, with the
+  planned fix noted in my tracker issue #3. The maintainer closed it on
+  31 Dec 2026 with his own commit adding SignatureVersion 2 support
+  (`x509.SHA256WithRSA` when `SignatureVersion` is "2"), so no fork or PR
+  from me is needed and that track is closed. Not my merged work.
