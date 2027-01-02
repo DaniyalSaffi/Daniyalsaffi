@@ -58,7 +58,7 @@ Projects I follow and contribute to: Chatwoot, ERPNext, Listmonk, Twenty.
 ## January 2027 updates
 
 - **Listmonk** — issue #3472 (SES bounces rejected when the SNS topic uses
-  SignatureVersion 2): I reported and tracked this on 30-31 Dec, with the
+  SignatureVersion 2): I tracked this on 30-31 Dec, with the
   planned fix noted in my tracker issue #3. The maintainer closed it on
   31 Dec 2026 with his own commit adding SignatureVersion 2 support
   (`x509.SHA256WithRSA` when `SignatureVersion` is "2"), so no fork or PR
